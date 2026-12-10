@@ -318,7 +318,15 @@ navegador dele e não altera o padrão.
 
 GPL v2 ou posterior. Veja [LICENSE](LICENSE).
 
-Desenvolvido por [Mayara Nascimento](https://github.com/maycristina).
+## Autoria
+
+O Jim é um projeto de **Mayara Cristina** (Mayara Nascimento), programadora de sistemas e designer de UX/UI,
+publicado sob o selo criativo **MABO**.
+
+- Autora: [mayaracristina.dev](https://mayaracristina.dev) · [GitHub](https://github.com/maycristina) · [LinkedIn](https://www.linkedin.com/in/mayara-cristina)
+- Selo criativo: [mabo.cc](https://mabo.cc)
+- Site do plugin: [jim.mabo.cc](https://jim.mabo.cc/)
+- Diretório oficial: [wordpress.org/plugins/jim-conversor-acessivel](https://wordpress.org/plugins/jim-conversor-acessivel/)
 
 ---
 
